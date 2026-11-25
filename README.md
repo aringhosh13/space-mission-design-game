@@ -47,3 +47,4 @@ The interface contract lives in `src/shared/types.ts`.
 The active engine is in `src/engine/`; the old preview fixture remains in `src/preview/engine.ts`.
 The repository is public by the owner's choice. NASA data, real fuel/orbit constraints,
 resource processing and unexpected events are pending. Confidence values are fictional game values.
+
